@@ -1,9 +1,6 @@
 {
-  "last_published": "2026-12-01T06:54:01Z",
+  "last_published": "2026-12-01T08:07:47Z",
   "seen_ids": [
-    "video:1030442",
-    "video:1030443",
-    "video:1030444",
     "video:1030483",
     "video:1030471",
     "video:1030481",
@@ -300,6 +297,9 @@
     "video:1031268",
     "video:1031388",
     "video:1031394",
-    "video:1031190"
+    "video:1031190",
+    "video:1031331",
+    "video:1030788",
+    "video:1031234"
   ]
 }
